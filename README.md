@@ -60,4 +60,4 @@
 
 ## 友情链接
 
-- [linuxdo.com](https://linuxdo.com)
+- [linux.do](https://linux.do)
