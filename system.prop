@@ -1,0 +1,4 @@
+# Keep USB DACs / USB earphones free of system sound effects (same as the
+# old 20260523 module did), so rhythm games played with earphones are not
+# processed.
+ro.vendor.audio.soundfx.usb=false

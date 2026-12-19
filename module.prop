@@ -1,0 +1,6 @@
+id=MiPadSoundBoostX_Piano_Full
+name=MiPadSoundBoostX_Piano 饱满重调版
+version=v2.7 (2026-12-12)
+versionCode=2026121208
+author=原版 HuberyBrook、是Ray酱呀、Sc素菜、NikoRur_QwQRuaa / 重调 XIAOKU2300（LINUX DO：鸟人_BirdDude）
+description=基于小米原厂杜比调校重做：保留扬声器保护，补足低频和人声厚度，去掉过时的高采样率改动；音游的低延迟通道不经过任何音效。重启后这里会显示是否生效。
